@@ -1,0 +1,9 @@
+Django<5.0,>=4.2
+mysqlclient>=2.1
+djangorestframework>=3.14
+djangorestframework-simplejwt>=5.2
+streamlit>=1.50.0
+requests==2.31.0
+pillow==11.0.0
+pandas
+matplotlib
